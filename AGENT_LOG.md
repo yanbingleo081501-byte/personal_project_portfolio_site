@@ -51,3 +51,11 @@ A live-site review on December 17 confirmed the public portfolio loads, the repo
 The review also found an inconsistency between the Chicago Airbnb cover (5,883 listings and approximately 0.71 R²) and the deployed calculator (5,803 listings and R² approximately 0.72). That discrepancy is documented here as open; it should be corrected and verified against the source model. The review did not successfully establish a true mobile viewport, so mobile responsiveness remains to be verified. External links were inspected but not all destinations were exercised.
 
 Any further fixes, testing results, or design revisions should be appended to this log only after they actually occur. Do not record unperformed tests as passed.
+
+## Accuracy and responsive review — PR #7
+
+- Corrected the Airbnb cover image and alt text to 5,803 listings and R² ≈ 0.72. The bundled calculator matches the uploaded HTML byte for byte and reports 0.720730339. Retained the separate prototype figures in the version note.
+- Compared key claims with the coffee team presentation, Airbnb calculator and README, housing explorer and sales CSV, and AWG documentation and Workbench capture. Recalculated housing counts and Athens means and medians. No other discrepancy confirmed.
+- Tested Chromium at 320, 390, 768 and 1440 px, including mobile touch emulation at the two narrowest widths. Navigation, hero links, timeline toggles, project cards, all four ten-section dialogs, visual enlargement, closing, dessert zoom and email reveal/copy passed. Verified clipboard contents. No page or project dialog horizontal overflow. Intro text measured 15–17 px and card text 16 px. Navigation labels fit but reach 10 px at 320 px.
+- Opened all 16 gallery cards at 320, 390 and 1280 px. Tested previous/next, keyboard, close and mobile swipes. The linked calculator opened at all four main widths and changed from $305 to $338 when adding a bedroom.
+- Verified new-tab requests for the housing explorer, data dictionary, Shelf Talk and LinkedIn at 390 and 1440 px. The GitHub data dictionary returned HTTP 200. The network proxy denied connections to GitHub Pages, Hugging Face and LinkedIn (403), so live destination availability remains unverified for those three links.
